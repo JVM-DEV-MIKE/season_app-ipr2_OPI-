@@ -77,3 +77,13 @@ def parse_date(day_str: str, month_str: str, year_str: str) -> tuple[int, int, i
             ) from e
 
     return values["День"], values["Месяц"], values["Год"]
+
+def get_season_hint(season: str) -> str:
+    """Возвращает краткую подсказку по времени года."""
+    hints = {
+        "Зима": "Холодно, одевайтесь теплее!",
+        "Весна": "Природа просыпается.",
+        "Лето": "Самое тёплое время года.",
+        "Осень": "Время собирать урожай.",
+    }
+    return hints.get(season, "")
