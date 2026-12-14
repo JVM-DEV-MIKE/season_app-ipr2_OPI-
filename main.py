@@ -28,8 +28,10 @@ class SeasonApp:
         # Заголовок
         tk.Label(
             self.root,
-            text="Время года — версия 2",
-            font=("Segoe UI", 12, "bold"),
+
+            text="Время года — версия 1",
+
+        font = ("Segoe UI", 12, "bold"),
         ).pack(pady=(15, 10))
 
         # Поля ввода
